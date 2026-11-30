@@ -76,4 +76,4 @@ Sistema de Notificaciones
 
 3. DIAGRAMA CASOS DE USO.
 
-![Diagrama de Casos de Uso](./diagrama-casos-uso.drawio.png)
+![Diagrama de Casos de Uso](./diagrama-casos-uso.drawio)
